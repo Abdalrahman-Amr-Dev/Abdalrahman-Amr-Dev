@@ -68,17 +68,31 @@
   <img src="https://img.shields.io/badge/Trivy-30363d?style=flat-square&logo=trivy&logoColor=white" alt="Trivy" />
 </p>
 
-<h4>AI, integrations & frontend</h4>
-<p><img src="https://skillicons.dev/icons?i=opencv,react,nextjs,astro,tailwind,threejs,firebase&theme=dark" height="48" alt="OpenCV, React, Next.js, Astro, Tailwind CSS, Three.js, Firebase" /></p>
+<h4>AI & computer vision</h4>
+<p><img src="https://skillicons.dev/icons?i=opencv&theme=dark" height="48" alt="OpenCV" />&nbsp;&nbsp;<img src="assets/yolo.svg" height="48" alt="YOLOv8 (Ultralytics)" />&nbsp;&nbsp;<img src="assets/onnx.svg" height="48" alt="ONNX Runtime" />&nbsp;&nbsp;<img src="assets/mcp.svg" height="48" alt="Model Context Protocol" />&nbsp;&nbsp;<img src="assets/gemini.svg" height="48" alt="Gemini" /></p>
 <p>
-  <img src="https://img.shields.io/badge/MCP-30363d?style=flat-square&logo=modelcontextprotocol&logoColor=white" alt="MCP" />
-  <img src="https://img.shields.io/badge/YOLOv8-30363d?style=flat-square&logo=ultralytics&logoColor=white" alt="YOLOv8" />
-  <img src="https://img.shields.io/badge/ONNX%20Runtime-30363d?style=flat-square&logo=onnx&logoColor=white" alt="ONNX Runtime" />
+  <img src="https://img.shields.io/badge/YOLOv8-30363d?style=flat-square" alt="YOLOv8" />
+  <img src="https://img.shields.io/badge/ONNX%20Runtime-30363d?style=flat-square" alt="ONNX Runtime" />
+  <img src="https://img.shields.io/badge/MCP-30363d?style=flat-square" alt="MCP" />
   <img src="https://img.shields.io/badge/OpenAI-30363d?style=flat-square" alt="OpenAI" />
-  <img src="https://img.shields.io/badge/Gemini-30363d?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini" />
-  <img src="https://img.shields.io/badge/Stripe-30363d?style=flat-square&logo=stripe&logoColor=white" alt="Stripe" />
-  <img src="https://img.shields.io/badge/Agora-30363d?style=flat-square" alt="Agora" />
+  <img src="https://img.shields.io/badge/Gemini-30363d?style=flat-square" alt="Gemini" />
+  <img src="https://img.shields.io/badge/Whisper-30363d?style=flat-square" alt="Whisper" />
+</p>
+
+<h4>Integrations</h4>
+<p><img src="assets/stripe.svg" height="48" alt="Stripe" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=firebase&theme=dark" height="48" alt="Firebase" /></p>
+<p>
+  <img src="https://img.shields.io/badge/Agora%20RTC-30363d?style=flat-square" alt="Agora RTC" />
   <img src="https://img.shields.io/badge/Stream%20Chat-30363d?style=flat-square" alt="Stream Chat" />
+  <img src="https://img.shields.io/badge/Firebase%20Cloud%20Messaging-30363d?style=flat-square" alt="Firebase Cloud Messaging" />
+  <img src="https://img.shields.io/badge/Sumsub-30363d?style=flat-square" alt="Sumsub" />
+</p>
+
+<h4>Frontend</h4>
+<p><img src="https://skillicons.dev/icons?i=react,nextjs,astro,tailwind,threejs&theme=dark" height="48" alt="React, Next.js, Astro, Tailwind CSS, Three.js" /></p>
+<p>
+  <img src="https://img.shields.io/badge/shadcn%2Fui-30363d?style=flat-square&logo=shadcnui&logoColor=white" alt="shadcn/ui" />
+  <img src="https://img.shields.io/badge/GSAP-30363d?style=flat-square&logo=greensock&logoColor=white" alt="GSAP" />
 </p>
 
 </div>
